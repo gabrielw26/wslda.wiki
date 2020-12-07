@@ -1,7 +1,12 @@
-This math is inline $`a^2+b^2=c^2`$.
+# General info
+* [Types of codes](types-of-codes)
 
-This is on a separate line
+# Using codes
 
-```math
-a^2+b^2=c^2
-```
+## Static codes (st-wslda)
+
+## Time-dependent codes (td-wslda) 
+  
+# Auxiliary tools
+
+# Troubleshooting
