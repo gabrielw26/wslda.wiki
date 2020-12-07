@@ -1,5 +1,5 @@
 # General info
-* [Types of codes](types-of-codes)
+* [Types of codes](Types of codes)
 
 # Using codes
 
