@@ -3,10 +3,10 @@
 * [Installing the toolkit](Installing the toolkit)
 * [Activating ELPA](Activating ELPA)
 * [Folders structure](Folders structure)
+* [Auxiliary tools](Auxiliary tools)
 
 # Using codes
 * [Setting up calculations](Setting up calculations)
-* [Auxiliary tools](Auxiliary tools)
 
 ## Static codes (st-wslda)
 
