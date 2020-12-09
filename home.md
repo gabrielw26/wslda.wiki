@@ -6,6 +6,7 @@
 
 # Using codes
 * [Setting up calculations](Setting up calculations)
+* [Computation domain](Computation domain)
 
 ## Static codes (st-wslda)
 * [Setting up diagonalization engine](Setting up diagonalization engine)
