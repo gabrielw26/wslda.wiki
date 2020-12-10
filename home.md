@@ -3,6 +3,7 @@
 * [Installing the toolkit](Installing the toolkit)
 * [Folders structure](Folders structure)
 * [W-data format](W-data format)
+* [Integration with VisIt](Integration with VisIt)
 * [Auxiliary tools](Auxiliary tools)
 
 # Using codes
