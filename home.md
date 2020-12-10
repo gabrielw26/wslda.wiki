@@ -2,6 +2,7 @@
 * [Types of codes](Types of codes)
 * [Installing the toolkit](Installing the toolkit)
 * [Folders structure](Folders structure)
+* [W-data format](W-data format)
 * [Auxiliary tools](Auxiliary tools)
 
 # Using codes
@@ -13,7 +14,5 @@
 
 ## Time-dependent codes (td-wslda) 
 * [Configuring GPU machine](Configuring GPU machine)  
-
-# Auxiliary tools
 
 # Troubleshooting
