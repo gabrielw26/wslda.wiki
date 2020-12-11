@@ -10,6 +10,7 @@
 * [Setting up calculations](Setting up calculations)
 * [Computation domain](Computation domain)
 * [External potentials](External potentials)
+* [User defined parameters](User defined parameters)
 
 ## Static codes (st-wslda)
 * [Setting up diagonalization engine](Setting up diagonalization engine)
