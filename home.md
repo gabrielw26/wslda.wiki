@@ -15,6 +15,7 @@
 
 ## Static codes (st-wslda)
 * [Setting up diagonalization engine](Setting up diagonalization engine)
+* [Examples](st-wslda - examples)
 
 ## Time-dependent codes (td-wslda) 
 * [Configuring GPU machine](Configuring GPU machine)  
