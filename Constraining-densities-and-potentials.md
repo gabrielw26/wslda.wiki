@@ -79,18 +79,13 @@ Function are called as follow:
 ```c
 while( not (convergence criteria) )
 {
+    ...
     ... create hamiltoin matrix (potententials as input) ...
-
     ... diagonalize hamitonian ...
-    
     ... compute densities ...
-
     modify_densities(it, densall, dc_params, extra_data_size, extra_data) ;
-
     ... compute potentials according to selected EDF ...
-
     modify_potentials(it, densall, potsall, dc_params, extra_data_size, extra_data) ;
-
     ....
 }
 ```
