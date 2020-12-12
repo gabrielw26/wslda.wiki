@@ -1,4 +1,4 @@
-In each iteration used can impose *by hand* various constraints on densities or potentials.  
+In each iteration used can impose *by hand* various constraints on densities or potentials. [problem-definition.h](https://gitlab.fizyka.pw.edu.pl/gabrielw/wslda/-/blob/public/st-project-template/problem-definition.h) file provides handlers for these operations.  
 
 If you want to constrain density you need to provide a body of the function:
 ```c
