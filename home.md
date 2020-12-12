@@ -15,6 +15,7 @@
 
 ## Static codes (st-wslda)
 * [Setting up diagonalization engine](Setting up diagonalization engine)
+* [Constraining densities and potentials](Constraining densities and potentials)
 * [Examples](st-wslda - examples)
 
 ## Time-dependent codes (td-wslda) 
