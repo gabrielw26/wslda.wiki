@@ -9,7 +9,7 @@
 # Using codes
 * [Setting up calculations](Setting up calculations)
 * [Computation domain](Computation domain)
-* [Bulding blocks: energy functional, densities, potentials](Bulding blocks)
+* [Accessing physical quantities](Physical quantities)
 * [External potentials](External potentials)
 * [User defined parameters](User defined parameters)
 
