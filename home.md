@@ -2,6 +2,7 @@
 * [Types of codes](Types of codes)
 * [Installing the toolkit](Installing the toolkit)
 * [Folders structure](Folders structure)
+* [Functionals](Functionals)
 * [W-data format](W-data format)
 * [Integration with VisIt](Integration with VisIt)
 * [Auxiliary tools](Auxiliary tools)
