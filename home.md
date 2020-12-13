@@ -2,7 +2,6 @@
 * [Types of codes](Types of codes)
 * [Installing the toolkit](Installing the toolkit)
 * [Folders structure](Folders structure)
-* [Functionals](Functionals)
 * [W-data format](W-data format)
 * [Integration with VisIt](Integration with VisIt)
 * [Auxiliary tools](Auxiliary tools)
@@ -11,11 +10,13 @@
 * [Setting up calculations](Setting up calculations)
 * [Computation domain](Computation domain)
 * [Accessing physical quantities](Physical quantities)
+* [Functionals](Functionals)
 * [External potentials](External potentials)
 * [User defined parameters](User defined parameters)
 
 ## Static codes (st-wslda)
 * [Setting up diagonalization engine](Setting up diagonalization engine)
+* [Memory usage](st-wslda: Memory usage)
 * [Constraining densities and potentials](Constraining densities and potentials)
 * [Examples](st-wslda - examples)
 
