@@ -16,7 +16,7 @@
 
 ## Static codes (st-wslda)
 * [Setting up diagonalization engine](Setting up diagonalization engine)
-* [Memory usage](st-wslda: Memory usage)
+* [Memory usage](Memory usage (st-wslda))
 * [Constraining densities and potentials](Constraining densities and potentials)
 * [Examples](st-wslda - examples)
 
