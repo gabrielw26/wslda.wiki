@@ -21,6 +21,7 @@
 * [Controlling convergence](Convergence control)
 * [Broyden algorithm](Broyden algorithm)
 * [Fixed particle number and fixed chemical potential modes](Chemical potentials control)
+* [Strict 2D or 1D modes](Strict 2D or 1D mode)
 * [Examples](st-wslda - examples)
 
 ## Time-dependent codes (td-wslda) 
