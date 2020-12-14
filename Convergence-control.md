@@ -38,5 +38,3 @@ E_pairext: NEW=               0 OLD=               0 DIFF=               0 CONVS
     E_tot: NEW=      0.42400609 OLD=      0.42400536 DIFF=   7.2864682e-07 CONVSTATUS=  PASS
 ```
 
-# Ajusting of chemical potentials
-TODO
