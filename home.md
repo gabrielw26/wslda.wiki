@@ -13,6 +13,8 @@
 * [Functionals](Functionals)
 * [External potentials](External potentials)
 * [User defined parameters](User defined parameters)
+* [Setting reference scales](Reference scales)
+* [C and CUDA](C and CUDA)
 
 ## Static codes (st-wslda)
 * [Setting up diagonalization engine](Setting up diagonalization engine)
