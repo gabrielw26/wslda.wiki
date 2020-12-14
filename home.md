@@ -18,6 +18,7 @@
 * [Setting up diagonalization engine](Setting up diagonalization engine)
 * [Memory usage](Memory usage of st-wslda)
 * [Constraining densities and potentials](Constraining densities and potentials)
+* [Controlling convergence](Convergence control)
 * [Examples](st-wslda - examples)
 
 ## Time-dependent codes (td-wslda) 
