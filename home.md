@@ -19,6 +19,7 @@
 * [Memory usage](Memory usage of st-wslda)
 * [Constraining densities and potentials](Constraining densities and potentials)
 * [Controlling convergence](Convergence control)
+* [Fixed particle number and fixed chemical potential modes](Chemical potentials control)
 * [Examples](st-wslda - examples)
 
 ## Time-dependent codes (td-wslda) 
