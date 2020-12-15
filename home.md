@@ -7,6 +7,7 @@
 * [Auxiliary tools](Auxiliary tools)
 
 # Using codes
+* [Units](Units)
 * [Setting up calculations](Setting up calculations)
 * [Computation domain](Computation domain)
 * [Accessing physical quantities](Physical quantities)
