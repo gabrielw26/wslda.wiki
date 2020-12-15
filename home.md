@@ -15,6 +15,7 @@
 * [External potentials](External potentials)
 * [User defined parameters](User defined parameters)
 * [Setting reference scales](Reference scales)
+* [Finite temperature calculations](Finite temperature calculations)
 * [C and CUDA](C and CUDA)
 
 ## Static codes (st-wslda)
