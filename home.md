@@ -32,3 +32,4 @@
 * [Configuring GPU machine](Configuring GPU machine)  
 
 # Troubleshooting
+* [Common failures of static codes](Common failures of static codes)
