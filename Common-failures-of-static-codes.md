@@ -1,4 +1,4 @@
-# Signal: Segmentation fault (11)
+# Signal: Segmentation fault 
 ## Segmentation fault & ELPA
 ```
 [gabrielw@node2067 test]$ mpirun -np 8 ./st-wslda-2d input.txt 
