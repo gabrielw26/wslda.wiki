@@ -19,6 +19,7 @@
 * [C and CUDA](C and CUDA)
 
 ## Static codes (st-wslda)
+* [Paralellization scheme](Paralellization scheme of static codes)
 * [Setting up diagonalization engine](Setting up diagonalization engine)
 * [Memory usage](Memory usage of st-wslda)
 * [Constraining densities and potentials](Constraining densities and potentials)
