@@ -17,6 +17,8 @@
 * [Setting reference scales](Reference scales)
 * [Finite temperature calculations](Finite temperature calculations)
 * [C and CUDA](C and CUDA)
+* [Output files](Output files)
+* [Logger](Logger)
 
 ## Static codes (st-wslda)
 * [Paralellization scheme](Paralellization scheme of static codes)
