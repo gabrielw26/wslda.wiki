@@ -95,7 +95,7 @@ The BdG functional is equivalent to  Bogoliubov de-Gennes mean-field approximati
     \alpha_\downarrow\frac{\tau_{\downarrow}}{2} 
     + g\nu^{\dagger}\nu 
 ```  
-The (bare) coupling constant $`g`$ is related to scattering length by the formula $`g=4\pi\hbar^2a/m_r`$, where $`m_r`$ is twice of reduced mass, i.e.: $`\frac{1}{m_r}=\frac{1}{2}(\alpha_\uparrow+\alpha_\downarrow)`$.
+The (bare) coupling constant $`g`$ is related to scattering length by the formula $`g=4\pi\hbar^2a/m_r`$, where $`m_r`$ is twice of reduced mass, i.e.: $`\frac{1}{m_r}=\frac{1}{2}(\alpha_\uparrow+\alpha_\downarrow)`$. Default values of effective masses are $`\alpha_\uparrow=\alpha_\downarrow=1`$. See [mass imbalanced gas in a harmonic trap](https://gitlab.fizyka.pw.edu.pl/gabrielw/wslda/-/wikis/st-wslda-examples#example-3-mass-imbalanced-gas-in-a-harmonic-trap) to learn how to modify effective masses. 
 
 Below we provide predictions of BdG functional for total energy and paring gap as a function of coupling constant $`-ak_F`$ computed for uniform and spin-symmetric system. Results are compared with predictions of BCS theory, and as expected the agreement is observed for $`-ak_F<1`$.  
 ![BdG-E](uploads/a3e8e87c80efd2c4a31d2ea50dec6191/BdG-E.png)  
