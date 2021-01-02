@@ -32,7 +32,7 @@
 * [Examples](st-wslda-examples)
 
 ## Time-dependent codes (td-wslda) 
-* [Paralellization scheme](Paralellization scheme of time-depndent codes)
+* [Paralellization scheme](Paralellization scheme of time-dependent codes)
 * [Configuring GPU machine](Configuring GPU machine)  
 
 # Troubleshooting
