@@ -102,7 +102,9 @@ and it is reflected in the code output:
 # Number of nwf in [-ecut,+ecut] to be extracted is: 976 (50.8% of total number of states)
 ```
 ## Selecting p, q, and np
-By construction following constraint must be satisfied: `np/(p*q) = i` where `i` is an integer number (number of subgroups). If `p` and `q` are specified in the input file, the code will select them in a such way to maximize the number of simultaneous diagonalizations. Concerning matrix distribution, all requirements as described for 3D case apply here as well.
+By construction following constraint must be satisfied: `np/(p*q) = i` where `i` is an integer number (number of subgroups) and `i<=NZ/2`. If `p` and `q` are specified in the input file, the code will select them in a such way to maximize the number of simultaneous diagonalizations. Concerning matrix distribution, all requirements as described for 3D case apply here as well.
 
 # st-wslda-1d
-The diagonalization scheme for 1D code is the same as for 2D code, wich modification that now submatrices depend on two wave-vectors $`H(k_{y,i}, k_{z,j})`$
+The diagonalization scheme for 1D code is the same as for 2D code, wich modification that now submatrices depend on two wave-vectors $`H(k_{y,i}, k_{z,j})`$.  
+
+In 1D case typically we need to diagonalize a large number of small matrixes of size `matrix_size=2*NX`. For small sizes, of the order of thousand, typically the best performance is obtained for `p=q=1`, i.e. no block-cyclic distribution of the submatrices. 
