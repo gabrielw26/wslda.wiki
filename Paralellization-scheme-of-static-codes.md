@@ -34,7 +34,7 @@ By construction following constraint must be satisfied: `np=p*q`. When selecting
 # st-wslda-2d
 In this variant the code assumes that the quasi-particle wave functions have form:
 ```math
-\psi=\varphi(x,y)\frac{1}{\sqrt{L_z}}e^{ik_z z}
+\psi(x,y,z)=\varphi(x,y)\frac{1}{\sqrt{L_z}}e^{ik_z z}
 ```
 where
 ```math
