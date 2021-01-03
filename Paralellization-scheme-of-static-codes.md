@@ -40,8 +40,69 @@ where
 ```math
 k_z = 0, \pm 1 \frac{2\pi}{L_z}, \pm 2 \frac{2\pi}{L_z}, \ldots , +(N_z-1) \frac{2\pi}{L_z}
 ```
-and $`L_z = NZ*DZ`$ is the box length along z-direction. From physical point of view it means that we impose translation symmetry along z-direction. Under this assumption BdG matrix acquires block-diagonal form:
+and $`L_z = NZ*DZ`$ is the box length along z-direction. From physical point of view, it means that we impose translation symmetry along z-direction. Under this assumption BdG matrix acquires block-diagonal form:
 ![HBdG-2d](uploads/9659540e2c865b7a6736e55cec10aa50/HBdG-2d.png)  
-and diagonaiztion of the matrix is equivalent to diagonaliztion of submatrices $`H(k_{z,i})`$, each of them of size `matrix_size=2*NX*NY`. Moreover, the translation symmetry imposes that $`H(k_{z})=H(-k_{z})`$ and in practice it is sufficient to diagonalize only submatrices for positive $`k_z`$, which takes $NZ/2$ values. 
+and diagonalization of the matrix is equivalent to diagonalizations of submatrices $`H(k_{z,i})`$, each of them of size `matrix_size=2*NX*NY`. Moreover, the translation symmetry imposes that $`H(k_{z})=H(-k_{z})`$ and in practice it is sufficient to diagonalize only submatrices for positive $`k_z`$, which takes $NZ/2$ values. Submantcies can be diagonalized simultaneously.  
+
+To demonstrate parallelization scheme in 2D case, let us consider following lattice:
+```c
+#define NX 8
+#define NY 10
+#define NZ 12
+```
+As in the previous example (3D case) in the input file, we set:
+```
+# BLACS grid 
+p                       2
+q                       3
+```
+and we execute code with `np=24` processes:
+```bash
+mpirun -np 24 ./st-wslda-3d input.txt
+```
+For these settings, the single interaction requires $NZ/2=6$ diagonalizations.  The total set of processes will be dived into subgroups, each of size `p*q=6`. Thus the number of subgroups will be `24/6=4`. Each submatrix will be decomposed in block-cyclic fashion among `p*q` processes as in 3D case.
+This information is provided in the code output:
+```
+# CODE: ST-WSLDA-2D
+# LATTICE: 8 x 10 x 12
+ ...
+# NUMBER OF PLAN WAVES TO CONSIDER: 6
+# SETTINGS 4 KZGROUPS, EACH WITH GRID PROCESSES OF SIZE [2 x 3]
+# GROUP 0 WITH 6 PROCESSES HAS BEEN SUCCESSFULLY CREATED.
+# GROUP 1 WITH 6 PROCESSES HAS BEEN SUCCESSFULLY CREATED.
+# GROUP 2 WITH 6 PROCESSES HAS BEEN SUCCESSFULLY CREATED.
+# GROUP 3 WITH 6 PROCESSES HAS BEEN SUCCESSFULLY CREATED.
+# GROUP 0 COMPUTES FOR 2 k-values [0,2)
+# GROUP 1 COMPUTES FOR 2 k-values [2,4)
+# GROUP 2 COMPUTES FOR 1 k-values [4,5)
+# GROUP 3 COMPUTES FOR 1 k-values [5,6)
+# HAMILTONIAN SIZE: 160 x 160
+# HAMILTONIAN TOTAL STORAGE: 0.39MB
+# CREATING CBLACS GRIDs OF SIZE (pzheev): [2 x 3]
+```
+Note that here hamiltonian size means the size of submatrix `160=2*8*10`. 
+The computation process for single interaction is presented schematically in the figure below:
+![pscheme-2d](uploads/4792eecc243913bfd2e18d0fef09c90e/pscheme-2d.png)  
+ 
+and it is reflected in the code output:
+```
+# DIAGONALIZATION 1 2...
+# DIAGONALIZATION 1 4...
+# DIAGONALIZATION 1 5...
+# DIAGONALIZATION 1 0...
+# DIAGONALIZATION 1 5 DONE [0 sec] (EXTRACTED 38 STATES)
+# DIAGONALIZATION 1 4 DONE [0 sec] (EXTRACTED 64 STATES)
+# DIAGONALIZATION 1 2 DONE [0 sec] (EXTRACTED 106 STATES)
+# DIAGONALIZATION 1 0 DONE [0 sec] (EXTRACTED 120 STATES)
+# DIAGONALIZATION 1 1...
+# DIAGONALIZATION 1 3...
+# DIAGONALIZATION 1 3 DONE [0 sec] (EXTRACTED 102 STATES)
+# DIAGONALIZATION 1 1 DONE [0 sec] (EXTRACTED 118 STATES)
+# NWF=976
+# Number of nwf in [-ecut,+ecut] to be extracted is: 976 (50.8% of total number of states)
+```
+## Selecting p, q, and np
+By construction following constraint must be satisfied: `np/(p*q) = i` where `i` is an integer number (number of subgroups). If `p` and `q` are specified in the input file, the code will select them in a such way to maximize the number of simultaneous diagonalizations. Concerning matrix distribution, all requirements as described for 3D case apply here as well.
 
 # st-wslda-1d
+The diagonalization scheme for 1D code is the same as for 2D code, wich modification that now submatrices depend on two wave-vectors $`H(k_{y,i}, k_{z,j})`$
