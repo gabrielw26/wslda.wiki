@@ -40,6 +40,8 @@ where
 ```math
 k_z = 0, \pm 1 \frac{2\pi}{L_z}, \pm 2 \frac{2\pi}{L_z}, \ldots , +(N_z-1) \frac{2\pi}{L_z}
 ```
-and $`L_z = NZ*DZ`$ is the box length along z-direction. 
+and $`L_z = NZ*DZ`$ is the box length along z-direction. From physical point of view it means that we impose translation symmetry along z-direction. Under this assumption BdG matrix acquires block-diagonal form:
+![HBdG-2d](uploads/9659540e2c865b7a6736e55cec10aa50/HBdG-2d.png)  
+and diagonaiztion of the matrix is equivalent to diagonaliztion of submatrices $`H(k_{z,i})`$, each of them of size `matrix_size=2*NX*NY`. Moreover, the translation symmetry imposes that $`H(k_{z})=H(-k_{z})`$ and in practice it is sufficient to diagonalize only submatrices for positive $`k_z`$, which takes $NZ/2$ values. 
 
 # st-wslda-1d
