@@ -32,5 +32,14 @@ By construction following constraint must be satisfied: `np=p*q`. When selecting
 * If `p=q=1` then the parallelization is not applied. It corresponds to the single CPU version of the code. The code should work for these settings as well (do not expect that you will be able to solve large problems then). 
 
 # st-wslda-2d
+In this variant the code assumes that the quasi-particle wave functions have form:
+```math
+\psi=\varphi(x,y)\frac{1}{\sqrt{L_z}}e^{ik_z z}
+```
+where
+```math
+k_z = 0, \pm 1 \frac{2\pi}{L_z}, \pm 2 \frac{2\pi}{L_z}, \ldots , +(N_z-1) \frac{2\pi}{L_z}
+```
+and $`L_z = NZ*DZ`$ is the box length along z-direction. 
 
 # st-wslda-1d
