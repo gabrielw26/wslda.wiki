@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # Energy
 Energy is computed from the formula:
 ```math
