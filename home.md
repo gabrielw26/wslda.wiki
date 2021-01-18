@@ -24,6 +24,7 @@
 * [Paralellization scheme](Paralellization scheme of static codes)
 * [Setting up diagonalization engine](Setting up diagonalization engine)
 * [Memory usage](Memory usage of st-wslda)
+* [Initilization of the solver](Initilization of the st-wslda solvers)
 * [Constraining densities and potentials](Constraining densities and potentials)
 * [Controlling convergence](Convergence control)
 * [Broyden algorithm](Broyden algorithm)
