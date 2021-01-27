@@ -19,6 +19,7 @@
 * [C and CUDA](C and CUDA)
 * [Output files](Output files)
 * [Logger](Logger)
+* [Global variables](Global variables)
 
 ## Static codes (st-wslda)
 * [Paralellization scheme](Paralellization scheme of static codes)
