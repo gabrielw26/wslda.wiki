@@ -22,7 +22,7 @@
 * [Global variables](Global variables)
 
 ## Static codes (st-wslda)
-* [Paralellization scheme](Paralellization scheme of static codes)
+* [Parallelization scheme](Parallelization scheme of static codes)
 * [Setting up diagonalization engine](Setting up diagonalization engine)
 * [Memory usage](Memory usage of st-wslda)
 * [Initialization of the solver](Initialization of the st-wslda solvers)
