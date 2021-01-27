@@ -60,7 +60,7 @@ and we execute code with `np=24` processes:
 ```bash
 mpirun -np 24 ./st-wslda-3d input.txt
 ```
-For these settings, the single interaction requires $NZ/2=6$ diagonalizations.  The total set of processes will be dived into subgroups, each of size `p*q=6`. Thus the number of subgroups will be `24/6=4`. Each submatrix will be decomposed in block-cyclic fashion among `p*q` processes as in 3D case.
+For these settings, the single iteration requires `NZ/2=6` diagonalizations.  The total set of processes will be dived into subgroups, each of size `p*q=6`. Thus the number of subgroups will be `24/6=4`. Each submatrix will be decomposed in block-cyclic fashion among `p*q` processes as in 3D case.
 This information is provided in the code output:
 ```
 # CODE: ST-WSLDA-2D
@@ -81,7 +81,7 @@ This information is provided in the code output:
 # CREATING CBLACS GRIDs OF SIZE (pzheev): [2 x 3]
 ```
 Note that here hamiltonian size means the size of submatrix `160=2*8*10`. 
-The computation process for single interaction is presented schematically in the figure below:
+The computation process for single iteration is presented schematically in the figure below:
 ![pscheme-2d](uploads/4792eecc243913bfd2e18d0fef09c90e/pscheme-2d.png)  
  
 and it is reflected in the code output:
