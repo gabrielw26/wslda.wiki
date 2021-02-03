@@ -36,9 +36,9 @@
 ## Time-dependent codes (td-wslda) 
 * [Paralellization scheme](Paralellization scheme of time-dependent codes)
 * [Configuring GPU machine](Configuring GPU machine)
-* [Integration scheme](Integration scheme)  
+* [Integration scheme - ABM algorithm](Integration scheme)  
 * [Initialization of the solver](Initialization of the td-wslda solvers)
-* [Starting from non-stationary state](Starting from non-stationary state)
+* [Starting ABM algorithm](Starting ABM algorithm)
 
 # Troubleshooting
 * [Common failures of static codes](Common failures of static codes)
