@@ -42,3 +42,4 @@
 
 # Troubleshooting
 * [Common failures of static codes](Common failures of static codes)
+* [Common failures of time-dependent codes](Common failures of time-dependent codes)
