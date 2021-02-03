@@ -36,6 +36,7 @@
 ## Time-dependent codes (td-wslda) 
 * [Paralellization scheme](Paralellization scheme of time-dependent codes)
 * [Configuring GPU machine](Configuring GPU machine)  
+* [Initialization of the solver](Initialization of the td-wslda solvers)
 
 # Troubleshooting
 * [Common failures of static codes](Common failures of static codes)
