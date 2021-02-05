@@ -11,5 +11,8 @@ u_{n,k_z}(x,y)\\
 v_{n,k_z}(x,y)
 \end{pmatrix}\dfrac{1}{\sqrt{L_z}}e^{ik_z z}
 ```
+Moreover, you need to normalize the wave-functions by yourself.  
+ 
+Explore these files to learn more:
 * see: TODO for the template
 * see: TODO for an example demonstrating of extraction of an expectation value of the angular momentum operator for each quasi-particle state. 
