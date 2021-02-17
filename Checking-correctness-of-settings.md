@@ -1,8 +1,10 @@
-In many cases, before submission of computation to hpc queue system, we would like to check the correctness of various settings to minimize the risk of job failure. W-SLDA Toolkit provides a set of tools that can be used for testing the settings. To build these tools, execute in your project folder:
+**for VERSION above 2021.02.09**   
+
+In many cases, before submission of computation to hpc queue system, we would like to check the correctness of various settings to minimize the risk of job failure. W-SLDA Toolkit provides a set of extensions that can be used for testing the settings. To build these tools, execute in your project folder:
 ```bash
-make tools
+make ext
 ```
-The command will generate the following tools:  
+The command will compile selected tools from [extensions](https://gitlab.fizyka.pw.edu.pl/gabrielw/wslda/-/tree/public/extensions), namely:  
 
 | tool name | scope | description | execution|
 | ---      |  ------  |----------|---------|
