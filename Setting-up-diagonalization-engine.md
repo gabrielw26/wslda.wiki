@@ -65,5 +65,7 @@ It is recommended to use `PZHEEVR`. This engine takes advantage from the fact th
 (2-CPU): `ELPA_SOLVER_2STAGE`, `ELPA_2STAGE_COMPLEX_DEFAULT` or `ELPA_2STAGE_REAL_DEFAULT`  
 
 ## Plots 
-These scalings are derived empirically.
-![summit-scaling](uploads/902dbf6ba1829c28d250bc105ffc35cf/summit-scaling.png)
+These scalings are derived empirically: points correspond to **real** measurement on target system, while line presents a fit of ideal scaling for level-3 rutines ($`\sim N^3`$)
+### Summit
+The scaling was derived within ALCC grant [Quantum Turbulence in Fermi Superfluids](https://www.olcf.ornl.gov/web-project/quantum-turbulence-in-fermi-superfluids/).
+![summit-scaling](uploads/e27884d7a5cb4ed751635a06d3f25ca7/summit-scaling.png)
