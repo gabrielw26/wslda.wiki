@@ -25,7 +25,7 @@
 
 ## Static codes (st-wslda)
 * [Parallelization scheme](Parallelization scheme of static codes)
-* [Setting up diagonalization engine](Setting up diagonalization engine)
+* [Setting up diagonalization engine & Benchmarks](Setting up diagonalization engine)
 * [Memory usage](Memory usage of st-wslda)
 * [Initialization of the solver](Initialization of the st-wslda solvers)
 * [Constraining densities and potentials](Constraining densities and potentials)
@@ -38,6 +38,7 @@
 ## Time-dependent codes (td-wslda) 
 * [Paralellization scheme](Paralellization scheme of time-dependent codes)
 * [Configuring GPU machine](Configuring GPU machine)
+* [Benchmarks](td-wslda benchmarks)
 * [Integration scheme - ABM algorithm](Integration scheme)  
 * [Initialization of the solver](Initialization of the td-wslda solvers)
 * [Starting ABM algorithm](Starting ABM algorithm)
