@@ -32,6 +32,7 @@
 * [Controlling convergence](Convergence control)
 * [Broyden algorithm](Broyden algorithm)
 * [Fixed particle number and fixed chemical potential modes](Chemical potentials control)
+* [Automatic interpolations](Automatic interpolations)
 * [Strict 2D or 1D modes](Strict 2D or 1D mode)
 * [Examples](st-wslda-examples)
 
