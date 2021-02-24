@@ -75,3 +75,8 @@ mixingtype              p   # 'd' - mix densities, 'p' - mix potentials (default
 ```  
 
 Our tests show that typically the algorithm converges faster when *potentials* are used for the mixing procedure. However, we found (rare) cases where mixing of *densities* provides better efficiency. 
+## Disabling mixing in the first iteration
+In some cases, it is required to disable mixing in the first iteration. Typically, it is required when the solver has been [initialized manually](https://gitlab.fizyka.pw.edu.pl/gabrielw/wslda/-/wikis/Initialization%20of%20the%20st-wslda%20solvers#custom-initialization-of-the-solver), and thus integral integrity of data is not maintained. To do this use the following flag:
+```bash
+nomixstart              1       # do not do mixing for starting iteration
+```
