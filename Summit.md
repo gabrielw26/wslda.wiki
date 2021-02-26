@@ -1,6 +1,14 @@
 All data presented here are based on measurements from realistic calculations executed on [Summit](https://docs.olcf.ornl.gov/systems/summit_user_guide.html) system, within ALCC grant [Quantum Turbulence in Fermi Superfluids](https://www.olcf.ornl.gov/web-project/quantum-turbulence-in-fermi-superfluids/).
 # Cost scalings
-TODO
+## Static code
+* Raw data: [summit-scaling.txt](uploads/703387968474185a5966643ceb5591c6/summit-scaling.txt)
+* Gnuplot script: [summit-scaling.gp](uploads/7fc8391f39d6b9d48a6fee8b38c7b3a5/summit-scaling.gp)
+![summit-scaling](uploads/4b1539b1ccbb2ba6b582a5aba5ef5409/summit-scaling.png)
+
+## Time-dependent code
+* Raw data: [td-summit-scaling-1.txt](uploads/b56e4ba36e6b80e551b03e989f184985/td-summit-scaling-1.txt)
+* Gnuplot script: [td-summit-scaling-1.gp](uploads/4bb547fbfd3e814b9fc3b4d22646a88c/td-summit-scaling-1.gp)  
+![td-summit-scaling-1](uploads/a55446aeebc53cec31d32e6fd78e45f8/td-summit-scaling-1.png)
 
 # I/O performance
 ## Reading checkpoint
