@@ -13,6 +13,6 @@ Scalings presented here are based on our measurements
 # Scalings
 ## Summit
 ### `td-wslda-3d`, SLDA, spin symmetric system
-* Raw data: [td-summit-scaling-1.txt](uploads/1dcbc63570c67630dea05d493a508e74/td-summit-scaling-1.txt)
+* Raw data: [td-summit-scaling-1.txt](uploads/b56e4ba36e6b80e551b03e989f184985/td-summit-scaling-1.txt)
 * Gnuplot script: [td-summit-scaling-1.gp](uploads/4bb547fbfd3e814b9fc3b4d22646a88c/td-summit-scaling-1.gp)  
-![td-summit-scaling-1](uploads/13b0d15749aa887f0932ec90e398d0fb/td-summit-scaling-1.png)
+![td-summit-scaling-1](uploads/a55446aeebc53cec31d32e6fd78e45f8/td-summit-scaling-1.png)
