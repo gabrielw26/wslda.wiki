@@ -10,6 +10,9 @@ All data presented here are based on measurements from realistic calculations ex
 * Gnuplot script: [td-summit-scaling-1.gp](uploads/4bb547fbfd3e814b9fc3b4d22646a88c/td-summit-scaling-1.gp)  
 ![td-summit-scaling-1](uploads/a55446aeebc53cec31d32e6fd78e45f8/td-summit-scaling-1.png)
 
+# Strong scaling
+![W-SLDA_td-wslda-3d__SLDA__spin-symmetry__72_3__SUMMIT_](uploads/7b100fed6265aff048a7fca3d543ae54/W-SLDA_td-wslda-3d__SLDA__spin-symmetry__72_3__SUMMIT_.png)
+
 # I/O performance
 ## Reading checkpoint
 ```
