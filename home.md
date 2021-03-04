@@ -13,6 +13,7 @@
 * [Computation domain](Computation domain)
 * [Accessing physical quantities](Physical quantities)
 * [Functionals](Functionals)
+* [Regularization schemes of the pairing field](Regularization schemes of the pairing field)
 * [External potentials](External potentials)
 * [User defined parameters](User defined parameters)
 * [Setting reference scales](Reference scales)
