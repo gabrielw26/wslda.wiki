@@ -1,6 +1,6 @@
 [[_TOC_]]
-# Inroduction
-W-SLDA Toolkit utilizes a local pairing field $`\Delta(\bm{r})`$. In such case renormalization
+# Introduction
+W-SLDA Toolkit utilizes a local pairing field $`\Delta(\bm{r})`$. In such case, renormalization
 procedure is required. There are two predefined regularization schemes that can be selected in `predefines.h` file:
 ```c
 /**
