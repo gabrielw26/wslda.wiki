@@ -64,6 +64,7 @@ All tests correspond to the extraction of **all** eigenvectors.
 | **221,184 = 2x48^3**    |46 | 84| 16 | 16 | complex| ELPA (1-GPU) | Summit | **736** | **18.8 nh** |  
 | 221,184     |46 | 84| 16 | 16 | complex| ELPA (2-GPU) | Summit | 3098       | 79.2 nh |  
 | 221,184     |46 | 84| 16 | 16 | complex| PZHEEVD | Summit | 5995       | 153.2 nh |
+| **500,000 = 2x50^3x100** | 96 | 112 | 16 | 16 | complex| ELPA (1-GPU) | Summit | **2,109** | **150.0 nh** |
 | **524,288 = 2x64^3** | 96 | 112 | 16 | 16 | complex| ELPA (1-GPU) | Summit | **2,217** | **157.7 nh** |
 | **746,496 = 2x72^3** | 112 | 192 | 16 | 16 | complex| ELPA (1-GPU) | Summit | **3,436** | **488.7 nh** |
 | **1,769,472 = 2x96^3** | 300 | 560 | 32 | 32 | complex| ELPA (1-GPU) | Summit | **52,024** | **57,804 nh** |
