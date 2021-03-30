@@ -10,7 +10,7 @@ Scalings presented here are based on our measurements
 |summit|`td-wslda-3d`|SLDA|64,232|$`48^3`$| 552 |0.0035|1|15.04|0.384|
 |summit|`td-wslda-3d`|SLDA|217,190|$`72^3`$| 2400 |0.0035|1|44.30|4.922|
 |summit|`td-wslda-3d`|SLDA|462,751|$`96^3`$| 14400 |0.0035|1|77.28|51.52|
-|summit|`td-wslda-2d`|SLDA|1,196,572|$`512^3\times 16`$| 12000 |0.0035|1|33.647|18.692|
+|summit|`td-wslda-2d`|SLDA|1,196,572|$`512^2\times 16`$| 12000 |0.0035|1|33.647|18.692|
 
 # Scalings
 ## Summit
