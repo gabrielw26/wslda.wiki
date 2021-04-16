@@ -54,7 +54,8 @@ All tests correspond to the extraction of **all** eigenvectors.
 | **32,768 = 2x128^2** | 6 | 8 | 16 | 16 | real | ELPA (2-GPU) | Cygnus | **93** | **0.052 nh** |
 | **45,000 = 2x150^2** | 6 | 8 | 16 | 16 | real | ELPA (2-GPU) | Cygnus | **217** | **0.12 nh** |
 | **45,000 = 2x150^2** | 6 | 8 | 16 | 16 | complex | ELPA (2-GPU) | Cygnus | **860** | **0.478 nh** |
-| **65,536 = 2x32^3** | 24 | 28 | 8 | 8 | complex| ELPA (1-GPU) | Summit | **118** | **0.52 nh** |
+| **65,536 = 2x32^3** | 24 | 28 | 32 | 32 | complex| ELPA (2-GPU) | Summit | **115** | **0.52 nh** |
+| 65,536 = 2x32^3 | 24 | 28 | 8 | 8 | complex| ELPA (1-GPU) | Summit | 118 | 0.52 nh |
 | **128,000 = 2x40^3** | 24 | 28 | 8 | 8 | complex| ELPA (1-GPU) | Summit | **435** | **1.93 nh** |
 | **128,000 = 2x40^3** | 20 | 20 | 32 | 32 | complex| ELPA (1-GPU) | Daint | **220** | **24.4 nh** |
 | 128,000 | 54 | 64 | 32 | 32 | complex| ELPA (2-CPU) | Daint | 677 | 54.1 nh |
@@ -71,6 +72,7 @@ All tests correspond to the extraction of **all** eigenvectors.
   
 
 (1-GPU): `ELPA_SOLVER_1STAGE`, `ELPA_2STAGE_COMPLEX_GPU` or `ELPA_2STAGE_REAL_GPU`  
+(1-CPU): `ELPA_SOLVER_1STAGE`, `ELPA_2STAGE_COMPLEX_DEFAULT` or `ELPA_2STAGE_REAL_DEFAULT`  
 (2-GPU): `ELPA_SOLVER_2STAGE`, `ELPA_2STAGE_COMPLEX_GPU` or `ELPA_2STAGE_REAL_GPU`  
 (2-CPU): `ELPA_SOLVER_2STAGE`, `ELPA_2STAGE_COMPLEX_DEFAULT` or `ELPA_2STAGE_REAL_DEFAULT`  
 
