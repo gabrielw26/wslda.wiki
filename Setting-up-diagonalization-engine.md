@@ -70,6 +70,7 @@ All tests correspond to the extraction of **all** eigenvectors.
 | **500,000 = 2x50^2x100** | 96 | 112 | 16 | 16 | complex| ELPA (1-GPU) | Summit | **2,109** | **150.0 nh** |
 | **524,288 = 2x64^3** | 96 | 112 | 16 | 16 | complex| ELPA (1-GPU) | Summit | **2,217** | **157.7 nh** |
 | **746,496 = 2x72^3** | 112 | 192 | 16 | 16 | complex| ELPA (1-GPU) | Summit | **3,436** | **488.7 nh** |
+| 746,496 | 112 | 192 | 64 | 64 | complex| ELPA (2-GPU) | Summit | 3,628 | 516.0 nh |
 | **1,769,472 = 2x96^3** | 300 | 560 | 32 | 32 | complex| ELPA (1-GPU) | Summit | **52,024** | **57,804 nh** |
   
 
