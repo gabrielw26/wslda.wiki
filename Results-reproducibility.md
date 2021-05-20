@@ -1,6 +1,6 @@
 # Introduction
 Results reproducibility is a very important issue in science. It has been already noted that in many cases reproducing your own results even after a few months (typical time scale of referee process) may be challenging. It is because in most cases it is not sufficient to have the same version of the code, but you also need precise knowledge about input parameters that were used. 
-Since the standard methodology in science is based on _try and fail_ methodology, typically at the end we end up with many datasets, and only a few of them is released to publication finally, while others serve as _experimental runs_.  W-SLDA implements a methodology that allows for results reproductions. Namely, the generated **results** are always accompanied by the **reproducibility pack**:  
+Since the standard methodology in science is based on _try and fail_ methodology, typically at the end we end up with many datasets, and only a few of them is released to publication finally, while others serve as _experimental runs_.  W-SLDA implements a methodology that allows for results reproduction. Namely, the generated **results** are always accompanied by the **reproducibility pack**:  
 ![reproducibility](uploads/c7145a8680529be0dae0212b3d81764b/reproducibility.png)
 
 # W-SLDA mechanism of results reproducibility
