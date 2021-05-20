@@ -8,4 +8,4 @@ Exiting!
 ```
 This type error indicates that there is not enough memory to run the code.  
 *Solution*: increase the number of GPUs.  
-*Note*: you can use [td-memory.py](https://gitlab.fizyka.pw.edu.pl/gabrielw/wslda/-/blob/public/tools/td-memory.py) to estimate the number of required GPUs for your problem. 
+*Note*: you can use [td-memory.py](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/blob/public/tools/td-memory.py) to estimate the number of required GPUs for your problem. 
