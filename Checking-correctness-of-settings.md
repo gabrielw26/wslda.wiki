@@ -4,7 +4,7 @@ In many cases, before submission of computation to hpc queue system, we would li
 ```bash
 make ext
 ```
-The command will compile selected tools from [extensions](https://gitlab.fizyka.pw.edu.pl/gabrielw/wslda/-/tree/public/extensions), namely:  
+The command will compile selected tools from [extensions](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/tree/public/extensions), namely:  
 
 | tool name | scope | description | execution|
 | ---      |  ------  |----------|---------|
