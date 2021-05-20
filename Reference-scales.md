@@ -18,7 +18,7 @@ There are following methods of  defining the $`k_F`$ reference scale:
 ```bash
 referencekF             1.0    # hard set for reference value of kF
 ```
-* *via process_params() function*: you can code value of reference scales in [problem-definition.h](https://gitlab.fizyka.pw.edu.pl/gabrielw/wslda/-/blob/public/st-project-template/problem-definition.h) file
+* *via process_params() function*: you can code value of reference scales in [problem-definition.h](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/blob/public/st-project-template/problem-definition.h) file
 ```c
 void process_params(double *params, double *kF, double *mu, size_t extra_data_size, void *extra_data)
 {
