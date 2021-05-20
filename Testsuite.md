@@ -99,3 +99,7 @@ diff: test1.cmp ref.test1
 
 After receiving report, it is recommended to copy it to your local device and remove it from the `testsuite` directory.
 
+# Contribution
+The Testsuite was implemented by:  
+* Maksymilian Odziemczyk, Warsaw University of Technology, Faculty of Physics, Computational Physics Research Interest Group
+* Bartosz Ruszczak, Warsaw University of Technology, Faculty of Physics, Computational Physics Research Interest Group
