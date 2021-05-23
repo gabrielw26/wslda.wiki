@@ -23,6 +23,7 @@
 * [Logger](Logger)
 * [Global variables](Global variables)
 * [Checking correctness of settings](Checking correctness of settings)
+* [Campaign of calculations](Campaign of calculations)
 
 ## Static codes (st-wslda)
 * [Parallelization scheme](Parallelization scheme of static codes)
