@@ -1,4 +1,4 @@
-**Version>2021.05.xx**  
+**Version>=2021.05.25**  
 
 W-SLDA Toolkit has implemented automated tests system. Each version is subject extensive testing process before release. The lates version was subject of more that 200 tests:
 ```
