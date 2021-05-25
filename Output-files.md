@@ -25,7 +25,8 @@ cp -r outprefix* new-location
 |`outprefix`.wtxt| Metdata file of W-DATA format |It is `txt` file.<br>  See for more [W-data format](W-data format)| R |
 | `outprefix`_*variable*.wdat | Binary files with saved variables. | See for more [W-data format](W-data format) |R|
 |`outprefix`.wlog| Log file |It is `txt` file.<br>  See for more [Logger](Logger)|R|
-|`outprefix`_check.stamp | File with control sums | It is `txt` |R|
+|`outprefix`.stdout| Standard output |It is `txt` file.|R|
+|`outprefix`_check.stamp | File with control sums | It is `txt` file.|R|
 |`outprefix`_input.txt | Copy of used input file | |RP|
 |`outprefix`_predefines.h | Copy of used for compilation `predefines.h` file | | RP|
 |`outprefix`_problem-definition.h | Copy of used for compilation `problem-definition.h` file | |RP|
