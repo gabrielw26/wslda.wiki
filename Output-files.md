@@ -18,7 +18,7 @@ cp -r outprefix* new-location
 ```
 
 # List of output files
-(R - results, RP - reproducibility pack)   
+(R - results, RP - [reproducibility pack](Results reproducibility))   
 
 | file name | content | comment| type |
 | --------- | ------- | ------ |------|
