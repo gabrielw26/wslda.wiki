@@ -158,7 +158,7 @@ void modify_potentials(int it, wslda_density h_densities, wslda_potential h_pote
     int lNX=h_densities.nx, lNY=h_densities.ny, lNZ=h_densities.nz; // local sizes
     int ix, iy, iz, ixyz;
     
-    if(it==-1 && wsldapid==0) printf("SETTING MY VALUES FOR STARTING POINT\n");
+    if(it==-1 && wsldapid==0) wprintf("SETTING MY VALUES FOR STARTING POINT\n");
     
     // ITERATE OVER ALL POINTS
     ixyz=0;
