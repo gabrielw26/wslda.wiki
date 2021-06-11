@@ -3,7 +3,7 @@ All data presented here are based on measurements from realistic calculations ex
 ## Static code
 * Raw data: [summit-scaling.txt](uploads/703387968474185a5966643ceb5591c6/summit-scaling.txt)
 * Gnuplot script: [summit-scaling.gp](uploads/7fc8391f39d6b9d48a6fee8b38c7b3a5/summit-scaling.gp)
-![summit-scaling](uploads/4b1539b1ccbb2ba6b582a5aba5ef5409/summit-scaling.png)
+![summit-scaling](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/raw/public/tex/scalings/summit/st-summit-scaling.png)
 
 ## Time-dependent code
 * Raw data: [td-summit-scaling-1.txt](uploads/b56e4ba36e6b80e551b03e989f184985/td-summit-scaling-1.txt)
