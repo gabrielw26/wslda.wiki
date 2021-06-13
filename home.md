@@ -45,6 +45,7 @@
 * [Integration scheme - ABM algorithm](Integration scheme)  
 * [Initialization of the solver](Initialization of the td-wslda solvers)
 * [Starting ABM algorithm](Starting ABM algorithm)
+* [Quantum friction](Quantum friction)
 
 ## Extensions
 * [W-SLDA Toolkit API](W-SLDA Toolkit API)
