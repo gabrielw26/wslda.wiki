@@ -1,0 +1,124 @@
+# kF=1.0
+# LATTICE: 128 x 128 x 128
+# SPACING: 1.000000 x 1.000000 x 1.000000
+# ENERGY DENSITY FUNCTIONAL: ASLDA
+# CREATING UNIFORM SOLUTION...
+# DEBUG: n_a=0.016887, n_b=0.016887
+# DEBUG: eF_a=0.500000, eF_b=0.500000, eF_avg=0.500000
+# DEBUG: N_a=35414.320000, N_b=35414.320000
+# DEBUG: p=0.000000
+# DEBUG: alph_a=1.094000, alph_b=1.094000, alph_plus=1.094000
+# DEBUG: dalphm_dna=4.618975, dalphm_dnb=-4.618975
+# DEBUG: dalphp_dna=0.000000, dalphp_dnb=-0.000000
+# DEBUG: dtildeC_dna=-0.314144, dtildeC_dnb=-0.314144
+# DEBUG: dD_dna=-0.263649, dD_dnb=-0.263649
+# DEBUG: D=-0.005343, tC=-0.031829
+# DEBUG: tau_a=0.010132, tau_b=0.010132
+# DEBUG: delta=0.250000, nu=0.007274
+# TEMPCONV: T=0.000000, iter=2667, delta/eF_a=0.517400, mu_a/eF_a=0.431173, delta/eF_b=0.517400, mu_b/eF_b=0.431173
+# TEMPCONV: T=0.000000, energy_kin=1.992756, energy_pot=-0.527298, energy_pair=-1.068784, energy_tot=0.396674
+# ENERGY CUT-OFF: EC=4.938645
+# UNIFORM SOLUTION: delta/eF_a=  0.5174, mu_a/eF_a=  0.4312, delta/eF_b=  0.5174, mu_b/eF_b=  0.4312, ec=  4.9386
+# UNIFORM SOLUTION: energy_kin=  1.992755505009, energy_pot= -0.527297824447, energy_pair= -1.068783695203, energy_tot=  0.396673985358
+# ENTROPY PER PARTICLE: S/NkB=  0.000000000000
+# UNIFORM SOLUTION: nwf=2191310
+
+# kF=0.8
+# LATTICE: 128 x 128 x 128
+# SPACING: 1.000000 x 1.000000 x 1.000000
+# ENERGY DENSITY FUNCTIONAL: ASLDA
+# CREATING UNIFORM SOLUTION...
+# DEBUG: n_a=0.008646, n_b=0.008646
+# DEBUG: eF_a=0.320000, eF_b=0.320000, eF_avg=0.320000
+# DEBUG: N_a=18132.132000, N_b=18132.132000
+# DEBUG: p=0.000000
+# DEBUG: alph_a=1.094000, alph_b=1.094000, alph_plus=1.094000
+# DEBUG: dalphm_dna=9.021435, dalphm_dnb=-9.021435
+# DEBUG: dalphp_dna=0.000000, dalphp_dnb=-0.000000
+# DEBUG: dtildeC_dna=-0.490850, dtildeC_dnb=-0.490850
+# DEBUG: dD_dna=-0.168735, dD_dnb=-0.168735
+# DEBUG: D=-0.001751, tC=-0.025464
+# DEBUG: tau_a=0.003320, tau_b=0.003320
+# DEBUG: delta=0.160000, nu=0.003724
+# TEMPCONV: T=0.000000, iter=3141, delta/eF_a=0.512131, mu_a/eF_a=0.423396, delta/eF_b=0.512131, mu_b/eF_b=0.423396
+# TEMPCONV: T=0.000000, energy_kin=2.224643, energy_pot=-0.527298, energy_pair=-1.300240, energy_tot=0.397105
+# ENERGY CUT-OFF: EC=5.106491
+# UNIFORM SOLUTION: delta/eF_a=  0.5121, mu_a/eF_a=  0.4234, delta/eF_b=  0.5121, mu_b/eF_b=  0.4234, ec=  5.1065
+# UNIFORM SOLUTION: energy_kin=  2.224643294161, energy_pot= -0.527297824447, energy_pair= -1.300240483850, energy_tot=  0.397104985863
+# ENTROPY PER PARTICLE: S/NkB=  0.000000000000
+# UNIFORM SOLUTION: nwf=2193518
+
+# kF=0.6
+# LATTICE: 128 x 128 x 128
+# SPACING: 1.000000 x 1.000000 x 1.000000
+# ENERGY DENSITY FUNCTIONAL: ASLDA
+# CREATING UNIFORM SOLUTION...
+# DEBUG: n_a=0.003648, n_b=0.003648
+# DEBUG: eF_a=0.180000, eF_b=0.180000, eF_avg=0.180000
+# DEBUG: N_a=7649.493200, N_b=7649.493200
+# DEBUG: p=0.000000
+# DEBUG: alph_a=1.094000, alph_b=1.094000, alph_plus=1.094000
+# DEBUG: dalphm_dna=21.384143, dalphm_dnb=-21.384143
+# DEBUG: dalphp_dna=0.000000, dalphp_dnb=-0.000000
+# DEBUG: dtildeC_dna=-0.872623, dtildeC_dnb=-0.872623
+# DEBUG: dD_dna=-0.094914, dD_dnb=-0.094914
+# DEBUG: D=-0.000415, tC=-0.019098
+# DEBUG: tau_a=0.000788, tau_b=0.000788
+# DEBUG: delta=0.090000, nu=0.001571
+# TEMPCONV: T=0.000000, iter=3718, delta/eF_a=0.507684, mu_a/eF_a=0.416150, delta/eF_b=0.507684, mu_b/eF_b=0.416150
+# TEMPCONV: T=0.000000, energy_kin=2.604386, energy_pot=-0.527298, energy_pair=-1.679927, energy_tot=0.397161
+# ENERGY CUT-OFF: EC=5.235503
+# UNIFORM SOLUTION: delta/eF_a=  0.5077, mu_a/eF_a=  0.4161, delta/eF_b=  0.5077, mu_b/eF_b=  0.4161, ec=  5.2355
+# UNIFORM SOLUTION: energy_kin=  2.604385697684, energy_pot= -0.527297824447, energy_pair= -1.679927085474, energy_tot=  0.397160787763
+# ENTROPY PER PARTICLE: S/NkB=  0.000000000000
+# UNIFORM SOLUTION: nwf=2195822
+
+# kF=0.4
+# LATTICE: 128 x 128 x 128
+# SPACING: 1.000000 x 1.000000 x 1.000000
+# ENERGY DENSITY FUNCTIONAL: ASLDA
+# CREATING UNIFORM SOLUTION...
+# DEBUG: n_a=0.001081, n_b=0.001081
+# DEBUG: eF_a=0.080000, eF_b=0.080000, eF_avg=0.080000
+# DEBUG: N_a=2266.516500, N_b=2266.516500
+# DEBUG: p=0.000000
+# DEBUG: alph_a=1.094000, alph_b=1.094000, alph_plus=1.094000
+# DEBUG: dalphm_dna=72.171483, dalphm_dnb=-72.171483
+# DEBUG: dalphp_dna=0.000000, dalphp_dnb=-0.000000
+# DEBUG: dtildeC_dna=-1.963397, dtildeC_dnb=-1.963397
+# DEBUG: dD_dna=-0.042184, dD_dnb=-0.042184
+# DEBUG: D=-0.000055, tC=-0.012732
+# DEBUG: tau_a=0.000104, tau_b=0.000104
+# DEBUG: delta=0.040000, nu=0.000466
+# TEMPCONV: T=0.000000, iter=4855, delta/eF_a=0.503089, mu_a/eF_a=0.409680, delta/eF_b=0.503089, mu_b/eF_b=0.409680
+# TEMPCONV: T=0.000000, energy_kin=3.347303, energy_pot=-0.527298, energy_pair=-2.422533, energy_tot=0.397472
+# ENERGY CUT-OFF: EC=5.326612
+# UNIFORM SOLUTION: delta/eF_a=  0.5031, mu_a/eF_a=  0.4097, delta/eF_b=  0.5031, mu_b/eF_b=  0.4097, ec=  5.3266
+# UNIFORM SOLUTION: energy_kin=  3.347302794917, energy_pot= -0.527297824447, energy_pair= -2.422532556207, energy_tot=  0.397472414262
+# ENTROPY PER PARTICLE: S/NkB=  0.000000000000
+# UNIFORM SOLUTION: nwf=2195822
+
+# kF=0.2
+# LATTICE: 128 x 128 x 128
+# SPACING: 1.000000 x 1.000000 x 1.000000
+# ENERGY DENSITY FUNCTIONAL: ASLDA
+# CREATING UNIFORM SOLUTION...
+# DEBUG: n_a=0.000135, n_b=0.000135
+# DEBUG: eF_a=0.020000, eF_b=0.020000, eF_avg=0.020000
+# DEBUG: N_a=283.314560, N_b=283.314560
+# DEBUG: p=0.000000
+# DEBUG: alph_a=1.094000, alph_b=1.094000, alph_plus=1.094000
+# DEBUG: dalphm_dna=577.371865, dalphm_dnb=-577.371865
+# DEBUG: dalphp_dna=0.000000, dalphp_dnb=-0.000000
+# DEBUG: dtildeC_dna=-7.853417, dtildeC_dnb=-7.853417
+# DEBUG: dD_dna=-0.010546, dD_dnb=-0.010546
+# DEBUG: D=-0.000002, tC=-0.006366
+# DEBUG: tau_a=0.000003, tau_b=0.000003
+# DEBUG: delta=0.010000, nu=0.000058
+# TEMPCONV: T=0.000000, iter=7514, delta/eF_a=0.498672, mu_a/eF_a=0.403701, delta/eF_b=0.498672, mu_b/eF_b=0.403701
+# TEMPCONV: T=0.000000, energy_kin=5.551858, energy_pot=-0.527298, energy_pair=-4.626862, energy_tot=0.397698
+# ENERGY CUT-OFF: EC=5.380757
+# UNIFORM SOLUTION: delta/eF_a=  0.4987, mu_a/eF_a=  0.4037, delta/eF_b=  0.4987, mu_b/eF_b=  0.4037, ec=  5.3808
+# UNIFORM SOLUTION: energy_kin=  5.551858227910, energy_pot= -0.527297824447, energy_pair= -4.626862470629, energy_tot=  0.397697932834
+# ENTROPY PER PARTICLE: S/NkB=  0.000000000000
+# UNIFORM SOLUTION: nwf=2195822
