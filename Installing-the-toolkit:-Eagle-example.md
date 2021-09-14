@@ -1,5 +1,7 @@
 This example describes step by step procedure that was executed in order to install the W-SLDA Toolkit on [Eagle (PCCS) system](https://wiki.man.poznan.pl/kdm/index.php?title=Eagle). 
 
+[[_TOC_]]
+
 # Step 1: Cloning the toolkit
 ```bash
 git clone https://gitlab.fizyka.pw.edu.pl/wtools/wslda.git
@@ -59,3 +61,13 @@ export WSLDA=/home/users/gabrielw/grant_518/project_data/wslda
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/users/gabrielw/grant_518/project_data/wslda/lib/wdata:/home/users/gabrielw/grant_518/project_data/wslda/lib/wderiv:/home/users/gabrielw/grant_518/project_data/wslda/lib/winterp
 export PATH=$PATH:/home/users/gabrielw/grant_518/project_data/wslda/lib/wdata/bin:/home/users/gabrielw/grant_518/project_data/wslda/tools/bin
 ```
+
+# Step 3: Compiling ELPA
+See [here](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/wikis/ELPA-installation-guide#installation-on-eagle) for instructions
+
+# Step 4: Setting templates for `st` codes
+
+
+# Step 5: Setting templates for `td` codes
+
+
