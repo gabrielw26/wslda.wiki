@@ -33,7 +33,6 @@ export PATH=$PATH:/mnt/storage_2/project_data/grant_518/wslda/lib/wdata/bin:/mnt
 
 # Step 3: Compiling ELPA
 See [here](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/wikis/ELPA-installation-guide#installation-on-eagle) for instructions.  
-ELPA provides tool
 
 # Step 4: Setting templates for `st` codes
 The same operations were applied to `st-project-template` and `st-testcase-uniform` folders. The following files were modified to the form as presented below.
