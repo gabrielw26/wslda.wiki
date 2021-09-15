@@ -1,4 +1,4 @@
-This example describes step by step procedure that was executed in order to install the W-SLDA Toolkit on [Eagle (PCCS) system](https://wiki.man.poznan.pl/kdm/index.php?title=Eagle). 
+This example describes step by step procedure that was executed in order to install the W-SLDA Toolkit on [Eagle (PCSS) system](https://wiki.man.poznan.pl/kdm/index.php?title=Eagle). 
 
 [[_TOC_]]
 
