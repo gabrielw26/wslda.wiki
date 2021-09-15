@@ -46,6 +46,7 @@
 * [Initialization of the solver](Initialization of the td-wslda solvers)
 * [Starting ABM algorithm](Starting ABM algorithm)
 * [Quantum friction](Quantum friction)
+* [Stabilizing ASLDA](Stabilizing ASLDA)
 
 ## Extensions
 * [W-SLDA Toolkit API](W-SLDA Toolkit API)
