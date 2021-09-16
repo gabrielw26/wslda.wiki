@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # Requirements
 ## Static codes (st-wslda)
 * C compiler (eg. `gcc`, intel compiler `icc`, ...)
