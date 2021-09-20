@@ -47,6 +47,7 @@
 * [Starting ABM algorithm](Starting ABM algorithm)
 * [Quantum friction](Quantum friction)
 * [Stabilization of ASLDA functional](Stabilization of ASLDA functional)
+* [Tracking of selected states](Tracking of selected states)
 
 ## Extensions
 * [W-SLDA Toolkit API](W-SLDA Toolkit API)
