@@ -23,7 +23,7 @@ and supplementing `printf` statement appropriate entry, like:
                 %18.10g %18.10g %18.10g 
                 %18.10g %18.10g %18.10g 
                 %18.10g %18.10g %18.10g %10.2f %20s\n",
-                                    <-- HERE
+                                 //  <-- HERE
         it, // 1
         npart[SPINA], // 2
         npart[SPINB], // 3
