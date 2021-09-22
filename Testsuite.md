@@ -3,11 +3,11 @@
 W-SLDA Toolkit has implemented automated tests system. Each version is subject extensive testing process before release. The lates version was subject of more than 200 tests:
 ```
 --- Summary ---
-TESTS: 210
-OK: 210
+TESTS: 216
+OK: 216
 FAIL: 0
 Done.
---- 20285.29 seconds ---
+--- 34181.88 seconds ---
 ```
 Documentation below describes how to define and execute the tests - for developers. 
 
