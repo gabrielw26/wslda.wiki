@@ -3,7 +3,7 @@
 * [Installing the toolkit](Installing the toolkit)
 * [Folders structure](Folders structure)
 * [Results reproducibility](Results reproducibility)
-* [W-data format](W-data format)
+* [W-data format](https://gitlab.fizyka.pw.edu.pl/wtools/wdata/-/wikis/wdata%20format%20concept)
 * [Integration with VisIt](https://gitlab.fizyka.pw.edu.pl/wtools/wdata/-/wikis/Visit-integration)
 * [Auxiliary tools](Auxiliary tools)
 
