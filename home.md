@@ -4,7 +4,7 @@
 * [Folders structure](Folders structure)
 * [Results reproducibility](Results reproducibility)
 * [W-data format](W-data format)
-* [Integration with VisIt](Integration with VisIt)
+* [Integration with VisIt](https://gitlab.fizyka.pw.edu.pl/wtools/wdata/-/wikis/Visit-integration)
 * [Auxiliary tools](Auxiliary tools)
 
 # Using codes
