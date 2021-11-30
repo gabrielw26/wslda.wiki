@@ -59,6 +59,7 @@
 
 # Performance
 * [Summit](Summit)
+* [Piz Daint](Piz Daint)
 
 # Troubleshooting
 * [Common failures of static codes](Common failures of static codes)
