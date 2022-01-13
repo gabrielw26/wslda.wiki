@@ -1,13 +1,11 @@
 **Version>=2021.05.25**  
 
-W-SLDA Toolkit has implemented automated tests system. Each version is subject extensive testing process before release. The lates version was subject of more than 200 tests:
+W-SLDA Toolkit has implemented an automated tests system. Each version is a subject extensive testing process before release. The latest version (2022.01.05) was subject of more than 250 tests:
 ```
 --- Summary ---
-TESTS: 216
-OK: 216
+TESTS: 258
+OK: 258
 FAIL: 0
-Done.
---- 34181.88 seconds ---
 ```
 Documentation below describes how to define and execute the tests - for developers. 
 
