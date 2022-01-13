@@ -38,7 +38,7 @@ The toolkit is equipped with various [libs](https://gitlab.fizyka.pw.edu.pl/wtoo
 ```
 ./install-libs.sh
 ```
-Once the compilation is finished you will get instruction how to set system variable in order to be able use W-SLDA Toolkit, example
+Once the compilation is finished you will get instructions on how to set system variables in order to be able to use W-SLDA Toolkit, for example
 ```
 gabrielw@e1135:~/grant_518/project_data/wslda$ ./install-libs.sh 
 Installing libs...
@@ -63,7 +63,7 @@ User starts with the template of a project where items like external potential, 
 * [st-project-template](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/tree/public/st-project-template) for static problems (`st-wslda` codes)
 * [td-project-template](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/tree/public/td-project-template) for time-dependent problems (`td-wslda` codes)  
 
-Within this folders `Makefile` compatible with your computing system must be provided.
+Within this folders `Makefile` and `machine.h` file compatible with your computing system must be provided.
 ## Makefile for static codes 
 Operation below apply to folders 
 * [st-project-template](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/tree/public/st-project-template)
