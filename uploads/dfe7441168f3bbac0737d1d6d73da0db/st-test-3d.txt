@@ -1,0 +1,76 @@
+# START OF THE MAIN FUNCTION
+# CODE: ST-WSLDA-3D
+# VERSION: 2022.01.05
+# LATTICE: 8 x 10 x 12
+# SPACING: 1.000000 x 1.000000 x 1.000000
+# USING ELPA.
+# ENERGY DENSITY FUNCTIONAL: ASLDA
+# SPINSYMMETRY MODE IS ACTIVE.
+# UNIFORM_TEST_MODE: Setting number of particles to be: (17.000000,17.000000)
+# AUTOMATIC DIVISION OF WORK - MAY NOT BE OPTIMAL!
+# HAMILTONIAN SIZE: 1920 x 1920
+# HAMILTONIAN TOTAL STORAGE: 0.055GB
+# CREATING CBLACS GRID OF SIZE [2 x 2] WITH BLOCK SIZE [8 x 8]
+# MIXING TYPE: (p)otentials.
+# CREATING UNIFORM SOLUTION...
+# DEBUG: solve_uniform_problem
+# DEBUG: n_a=0.017708, n_b=0.017708
+# DEBUG: eF_a=0.516086, eF_b=0.516086, eF_avg=0.516086
+# DEBUG: N_a=17.000000, N_b=17.000000
+# DEBUG: p=0.000000
+# DEBUG: alph_a=1.094000, alph_b=1.094000, alph_plus=1.094000
+# DEBUG: dalphm_dna=4.404706, dalphm_dnb=-4.404706
+# DEBUG: dalphp_dna=0.000000, dalphp_dnb=-0.000000
+# DEBUG: dtildeC_dna=-0.304352, dtildeC_dnb=-0.304352
+# DEBUG: dD_dna=-0.272131, dD_dnb=-0.272131
+# DEBUG: D=-0.005783, tC=-0.032337
+# SPIN SYMMETRY MODE!
+# DEBUG: tau_a=0.010967, tau_b=0.010967
+# DEBUG: delta=0.258043, nu=0.007627
+# TEMPCONV: T=0.010000, iter=92, delta/eF_a=0.510513, mu_a/eF_a=0.431982, delta/eF_b=0.510513, mu_b/eF_b=0.431982
+# TEMPCONV: T=0.010000, energy_kin=1.966897, energy_pot=-0.527298, energy_pair=-1.024258, energy_tot=0.415342
+# ENERGY CUT-OFF: EC=4.922903
+# UNIFORM SOLUTION: delta/eF_a=  0.5105, mu_a/eF_a=  0.4320, delta/eF_b=  0.5105, mu_b/eF_b=  0.4320, ec=  4.9229
+# UNIFORM SOLUTION: energy_kin=  1.966897355274, energy_pot= -0.527297824055, energy_pair= -1.024257772102, energy_tot=  0.415341759117
+# ENTROPY PER PARTICLE: S/NkB=  0.000000000000
+# UNIFORM SOLUTION: nwf=485
+# UNIFORM SAVE: Creating file with solution: `test/uniform.solution`
+# UNIFORM SAVE: File `test/uniform.solution` exists. Removing [overwrite=1]
+# CREATING FFTW PLANS...
+# EXECUTING: process_params(input->params, [1.015959], [0.222940,0.222940], 0, extra_data)
+# SETTING UP ELPA...
+# ELPA: SETTINGS SOLVER: `ELPA_SOLVER_1STAGE`
+# ELPA: ACTIVATING GPUs
+# ELPA: SETTINGS COMPLEX KERNEL: `ELPA_2STAGE_COMPLEX_DEFAULT`
+# SETTING UP OF ELPA  DONE.
+# EXECUTING: process_params(input->params, [1.015959], [0.222940,0.222940], 0, extra_data)
+# DIAGONALIZATION 0...
+# DIAGONALIZATION DONE [9 sec]
+# NUMBER OF EXTRACTED nwf IN ENERGY RANGE [-ecut,+ecut] IS 485 (25.3% OF TOTAL NUMBER OF STATES)
+# MUCHANGE FROM: mu_a/eF=      0.43198179  mu_b/eF=      0.43198179
+# MUCHANGE TO  : mu_a/eF=      0.43198179  mu_b/eF=      0.43198179
+# DENSITIES MIX: BROYDEN IS STORING DATA, MIXING=LINEAR
+# ENTROPY [T/eF=            0.01]: it=0
+    S/NkB: NEW=               0 OLD=               0 DIFF=               0
+# ANGULAR MOMENTUM: it=0
+   Lza/Na: NEW=               0 OLD=               0 DIFF=               0
+   Lzb/Nb: NEW=               0 OLD=               0 DIFF=               0
+   Lzt/Nt: NEW=               0 OLD=               0 DIFF=               0
+# CONVERGENCE REPORT PARTICLE NUMBER: it=0
+    SPINA: NEW=              17 OLD=              17 DIFF=   5.6843419e-14 CONVSTATUS=  PASS NPARTCONV=   2.2311575e-10
+    SPINB: NEW=              17 OLD=              17 DIFF=   5.6843419e-14 CONVSTATUS=  PASS NPARTCONV=   2.2311575e-10
+# CONVERGENCE REPORT ENERGY: it=0
+    E_kin: NEW=       1.9668974 OLD=       1.9668974 DIFF=  -7.4238683e-15 CONVSTATUS=  PASS
+    E_pot: NEW=     -0.52729782 OLD=     -0.52729782 DIFF=  -3.9215361e-10 CONVSTATUS=  PASS
+   E_pair: NEW=      -1.0242578 OLD=      -1.0242578 DIFF=  -1.0065924e-09 CONVSTATUS=  PASS
+   E_curr: NEW=               0 OLD=               0 DIFF=               0 CONVSTATUS=  PASS
+ E_potext: NEW=               0 OLD=               0 DIFF=               0 CONVSTATUS=  PASS
+E_pairext: NEW=               0 OLD=               0 DIFF=               0 CONVSTATUS=  PASS
+ E_velext: NEW=               0 OLD=               0 DIFF=               0 CONVSTATUS=  PASS
+  ------------------------------------------------------------------------------------------
+    E_tot: NEW=      0.41534176 OLD=      0.41534176 DIFF=  -1.3987533e-09 CONVSTATUS=  PASS
+# MINIMIZATION FUNCTION:      -3.20717237
+# FUNCTION CHANGED BY:      -0.00000001
+# WRITING CHECKPOINT FILE `test_checkpoint.dat`
+# TIMING rt_tot=   12.46: rt_diag=    9.27[74.37%] rt_redistrib=    0.59[ 4.70%] rt_dens=    0.04[ 0.34%] rt_pot=    0.00[ 0.03%] rt_me=    1.28[10.27%] rt_other=    1.28[10.29%]
+# ALGORITHM CONVERGED!
