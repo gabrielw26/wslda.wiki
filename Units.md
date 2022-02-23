@@ -49,6 +49,7 @@ Consider gas of $`{}^{6}\textrm{Li}`$. Moreover, let us assume that lattice spac
 | $`l`$ | $`0.1\,\mu\textrm{m}`$ |
 | $`\hbar`$ |  	$`1.055\times 10^{-34}\,\textrm{J s}`$ |
 | **code value** | **SI value** |
+|$`v=1`$ | $`0.106\,\frac{\textrm{m}}{\textrm{s}}`$|
 |$`t=1`$ | $`0.947\,\mu\textrm{s}`$|
 
 
