@@ -30,7 +30,7 @@ storage for templates that are machine-dependent like `machine.h` files, Makefil
 ```bash
 ./install-templates.py system
 ```
-* [tools](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/tree/public/testsuite)  
+* [testsuite](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/tree/public/testsuite)  
 the testing system of W-SLDA Toolkit and accompanying tests, see [here](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/wikis/Testsuite) for more info.
 * [tools](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/tree/public/tools)  
 collection of useful tools, mainly for data processing. After executing `make` the tools will be compiled to `tools/bin`.
