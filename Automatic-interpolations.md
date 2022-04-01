@@ -68,3 +68,5 @@ Automatic interpolations were designed to work correctly if the spatial extent h
 #        Make sure you understand what you are doing!
 # !!! --- ------- --- ------- --- ------- --- ------- --- ------- --- ------- --- !!!
 ```
+# Disable mixing in the first iteration
+For advanced functionals that have dependence on quantities that are cut-off dependent it is recommended to [disable mixing in the first iteration](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/wikis/Convergence-control#disabling-mixing-in-the-first-iteration). 
