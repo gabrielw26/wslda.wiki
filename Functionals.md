@@ -140,6 +140,8 @@ The last term of SLDAE functional (depending on currents $`j`$) introduces a sig
  * */
 #define SLDAE_FORCE_A1
 ```
+## Custom SLDAE
+The W-SLDA Toolkit allows for creating custom SLDAE-like functionals. For more info see [Custom SLDAE functional](Custom SLDAE functional).
 
 # Regularization scheme of pairing field
 By default, W-SLDA implements a regularization scheme of the pairing field known as Superfluid Local Density Approximation (SLDA). Precisely, the implemented formulas are (9.86)-(9.87) from paper [arXiv:1008.3933](https://arxiv.org/abs/1008.3933).  
