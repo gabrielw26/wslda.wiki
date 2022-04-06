@@ -2,6 +2,7 @@
 * [Types of codes](Types of codes)
 * [Installing the toolkit](Installing the toolkit)
 * [Folders structure](Folders structure)
+* [Code & Results quality](Code & Results quality)
 * [Results reproducibility](Results reproducibility)
 * [W-data format](https://gitlab.fizyka.pw.edu.pl/wtools/wdata)
   * [Format concept](https://gitlab.fizyka.pw.edu.pl/wtools/wdata/-/wikis/wdata%20format%20concept)
