@@ -1,4 +1,4 @@
-To start the [AMB algorithm](Integration scheme) one needs to initialize 
+To start the [ABM algorithm](Integration scheme) one needs to initialize 
 ```math
 f(y,t) \equiv \dfrac{1}{i}(\hat{H}(\{\varphi_n\},t)-\langle H\rangle_n)\varphi_n(\bm{r},t)
 ```
