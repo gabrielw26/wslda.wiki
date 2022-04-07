@@ -6,6 +6,16 @@ The priorities for W-SLDA Toolkit developers are as follow (from highest to lowe
 
 The highest priority is computation correctness, which is the fundamental issue in computational physics. 
 
+# W-SLDA Toolkit quality
+
+Within W-SLDA Toolkit we apply the following strategies to ensure high level of confidence of the computation correctness:
+
+| Level | Description | Actions within W-SLDA  |
+| ---      | ---      | ---      |
+| 1: Inspection of the results | TODO | TODO |
+| 2: Internal tests | TODO | TODO |
+| 3: Open-source & Transparency | TODO | TODO |
+
 
 # Links to interesting articles related to code & results quality 
 * [Does your code stand up to scrutiny?](https://www.nature.com/articles/d41586-018-02741-4)
