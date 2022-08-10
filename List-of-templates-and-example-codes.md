@@ -1,2 +1,4 @@
-* [extensions](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/blob/public/extensions/README.md): Varius codes of general usage.
-  * [post-processing-wf](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/blob/public/extensions/post-processing-wf/README.md): Codes for post-processing of wave-functions from static calculations. See also [here](Processing of wave functions).
+* [extensions](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/blob/public/extensions): Various codes of general usage.
+  * [post-processing-wf](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/blob/public/extensions/post-processing-wf): Codes for post-processing of wave-functions from static calculations. See also [here](Processing of wave-functions).
+  * [post-processing-qpe](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/blob/public/extensions/post-processing-qpe): Codes for post-processing of  quasiparticle energies from time-dependent calculations.
+  * [sldae](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/blob/public/extensions/sldae): tools for generating SLDAE type functionals.
