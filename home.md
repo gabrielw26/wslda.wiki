@@ -6,7 +6,7 @@
 * [Code & Results quality](Code & Results quality)
 * [Results reproducibility](Results reproducibility)
   * [Reproduction of calculations](Reproduction of calculations)
-  * [List of reproducibility packs](List of the reproducibility packs)
+  * [List of reproducibility packs](List of reproducibility packs)
 * [W-data format](https://gitlab.fizyka.pw.edu.pl/wtools/wdata)
   * [Format concept](https://gitlab.fizyka.pw.edu.pl/wtools/wdata/-/wikis/wdata%20format%20concept)
   * [C examples](https://gitlab.fizyka.pw.edu.pl/wtools/wdata/-/wikis/Examples/C-examples)
