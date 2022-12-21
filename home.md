@@ -51,6 +51,7 @@
 ## Time-dependent codes (td-wslda) 
 * [Paralellization scheme](Paralellization scheme of time-dependent codes)
 * [Configuring GPU machine](Configuring GPU machine)
+* [Estimation of the number of needed GPUs](Estimation of the number of needed GPUs)
 * [Benchmarks](td-wslda benchmarks)
 * [Integration scheme - ABM algorithm](Integration scheme)  
 * [Initialization of the solver](Initialization of the td-wslda solvers)
