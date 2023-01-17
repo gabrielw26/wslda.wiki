@@ -35,6 +35,7 @@
 * [Campaign of calculations](Campaign of calculations)
 
 ## Static codes (st-wslda)
+* [Workflow chart](st workflow chart)
 * [Parallelization scheme](Parallelization scheme of static codes)
 * [Setting up diagonalization engine & Benchmarks](Setting up diagonalization engine)
 * [Memory usage](Memory usage of st-wslda)
