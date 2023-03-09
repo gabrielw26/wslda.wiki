@@ -9,7 +9,7 @@ params[2]      =    2.0; # value of the params[2] in C style
 # ... and so on ...
 # ... if you need pass string parameter...
 strings0           aaa # accessible via (global) variable strings[0]
-strings[1]         aaa # accessible via (global) variable strings[1]
+strings[1]         bbb # accessible via (global) variable strings[1]
 strings[2]    =   "ccc"; # (global) variable strings[2], C style
 ```
 The maximal number of parameters is specified in `predefines.h` by macro-variable:  
