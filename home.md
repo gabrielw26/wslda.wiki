@@ -76,3 +76,4 @@
 # Troubleshooting
 * [Common failures of static codes](Common failures of static codes)
 * [Common failures of time-dependent codes](Common failures of time-dependent codes)
+* [Browsing the code](Browsing the code)
