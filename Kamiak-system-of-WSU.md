@@ -1,7 +1,6 @@
 To learn more about the Kamiak system configuration, see [here](https://hpc.wsu.edu/kamiak-hpc/what-is-kamiak/).
 
 ```
-# clone repo
 [gabriel.wlazowski@login-p2n02 wslda]$ git clone https://gitlab.fizyka.pw.edu.pl/wtools/cold-atoms.git
 [gabriel.wlazowski@login-p2n02 wslda]$ cd cold-atoms
 [gabriel.wlazowski@login-p2n02 cold-atoms]$ git checkout GW-branch 
