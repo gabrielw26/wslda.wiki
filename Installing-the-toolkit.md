@@ -180,3 +180,4 @@ export PATH=$PATH:/project/pr91/share/wslda/lib/wdata/bin:/project/pr91/share/ws
 # Installation examples
 
 * [Eagle system (PCSS, Poland)](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/wikis/Installing-the-toolkit:-Eagle-example)
+* [Kamiak system (WSU)](Kamiak system (WSU))
