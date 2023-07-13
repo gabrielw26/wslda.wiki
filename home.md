@@ -50,6 +50,7 @@
 * [Examples](st-wslda-examples)
 
 ## Time-dependent codes (td-wslda) 
+* [Workflow chart](td workflow chart)
 * [Paralellization scheme](Paralellization scheme of time-dependent codes)
 * [Configuring GPU machine](Configuring GPU machine)
 * [Estimation of the number of needed GPUs](Estimation of the number of needed GPUs)
