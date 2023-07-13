@@ -1,0 +1,1 @@
+![td-wslda-diagram](uploads/c15fdad169d952c749e1d2e3899d3c48/td-wslda-diagram.png)
