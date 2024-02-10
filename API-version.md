@@ -7,3 +7,4 @@
 | 20221120| |`modify_energies(...)` | `energy_unit(...)`|
 | 20230426| New tag [td]<br>`ENABLE_MODIFY_DENSITIES`| `modify_densities(...)` [td]|
 | 20231218 | | | `add_custom_variable_to_wdata_metadata(...)`<br>`write_custom_variable_to_wdata_set(...)`|
+| 20240131 | | | `write_wave_functions(...)` [td]|
