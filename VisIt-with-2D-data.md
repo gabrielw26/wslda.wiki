@@ -36,3 +36,4 @@ You need to remember that it is only a single plane, and it should be repeated `
 # DONE.
 ```
 The full 3D view is
+![image](uploads/1d766942e638673625551e5469e16209/image.png)
