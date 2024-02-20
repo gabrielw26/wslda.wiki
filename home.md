@@ -64,6 +64,7 @@
 * [Stabilization of ASLDA functional](Stabilization of ASLDA functional)
 * [Tracking of selected states](Tracking of selected states)
 * [Monitoring of conservation laws](Monitoring of conservation laws)
+* [Examples](td-wslda-examples)
 
 ## Extensions
 * [W-SLDA Toolkit API](W-SLDA Toolkit API)
