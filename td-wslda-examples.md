@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # Example 1: Time-dependent external potential
 Target: find a time evolution of the unitary Fermi gas confined in a harmonic trap:
 ```math
