@@ -1,3 +1,4 @@
+[[_TOC_]]
 # Introduction
 The priorities for W-SLDA Toolkit developers are as follows (from highest to lowest): 
 1. Correctness of computation.
