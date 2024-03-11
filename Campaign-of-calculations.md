@@ -1,5 +1,5 @@
 # Input file and repeated tags
-If in the `input` file the same tag appears more than once the code will apply the value that appears as last. For example:
+If in the `input` file, the same tag appears more than once, the code will apply the value that appears as last. For example:
 ``` bash
 temperature             0.01     # requested temperature in units of eF, default T=0
 energyconveps           1.0e-6   # energy convergence epsilon
@@ -16,7 +16,7 @@ temperature             0.03      # ... AND AGAIN TEMPERATURE ... THIS ONE WILL 
 Here, the `temperature` is provided three times, and finally, the value `0.03` will be used in the calculation.
 
 # Executing campaign of calculations
-The common situation is that we want to execute series calculations for various input parameters. As examples let us consider the case, where we would like to repeat the same calculations for temperatures 0.01, 0.02, 0.03. We can do it within the single script as follow:
+A common situation is when we want to execute a series of calculations for various input parameters. For example, let us consider the case where we want to repeat the same calculations for temperatures 0.01, 0.02, 0.03. We can do it within the single script as follows:
 ```bash
 # input.txt contains common settings for all runs
 
