@@ -10,7 +10,7 @@
 * [W-data format](https://gitlab.fizyka.pw.edu.pl/wtools/wdata)
   * [Format concept](https://gitlab.fizyka.pw.edu.pl/wtools/wdata/-/wikis/wdata%20format%20concept)
   * [C examples](https://gitlab.fizyka.pw.edu.pl/wtools/wdata/-/wikis/Examples/C-examples)
-  * [Python interface](https://hg.iscimath.org/forbes-group/wdata)
+  * [Python interface](https://pypi.org/project/wdata/)
   * [Python examples](https://gitlab.fizyka.pw.edu.pl/wtools/wdata/-/wikis/Examples/Python-examples)
 * [Integration with VisIt](https://gitlab.fizyka.pw.edu.pl/wtools/wdata/-/wikis/Visit-integration)
   * [Visualising 2D data](VisIt with 2D data)
