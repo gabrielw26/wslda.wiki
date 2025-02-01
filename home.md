@@ -61,6 +61,7 @@
 * [Initialization of the solver](Initialization of the td-wslda solvers)
 * [Starting ABM algorithm](Starting ABM algorithm)
 * [Quantum friction](Quantum friction)
+* [Noise filtering](Noise filtering)
 * [Stabilization of ASLDA functional](Stabilization of ASLDA functional)
 * [Tracking of selected states](Tracking of selected states)
 * [Monitoring of conservation laws](Monitoring of conservation laws)
