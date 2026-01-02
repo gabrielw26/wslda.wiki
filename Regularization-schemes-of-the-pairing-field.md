@@ -82,6 +82,6 @@ For the test, we used ASLDA functional with the parameters provided in https://a
 The graph below shows the sensitivity of the energy and the pairing gap as a function of the $`k_F/k_c`$, for the calculations with spherical cut-off. In this case, the energy is almost not sensitive to the choice of the $`k_F/k_c`$, while the pairing gap shows some residual dependence, but at an acceptable level. 
 ![spehrical-cutoff](uploads/0fa452388ed3b8f200e11bb3f5838e68/spehrical-cutoff.png)
 
-The next graph shows the results of the same test, but with the activated cubi cutoff scheme. In this case, we observe quantitative degradation of the quality of the results. This issue needs further investigation.  
+The next graph shows the results of the same test, but with the activated cubic cutoff scheme. In this case, we observe quantitative degradation of the quality of the results. This issue needs further investigation.  
 ![cubic-cutoff](uploads/fc0506f7d0323822452fe00b7ca981d3/cubic-cutoff.png)
 
