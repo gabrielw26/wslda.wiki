@@ -1,7 +1,7 @@
 # General info
-* [Types of codes](Types of codes)
-* [Installing the toolkit](Installing the toolkit)
-* [Converting the toolkit to HIP](Converting the toolkit to HIP)
+* [Types of codes](Types-of-codes)
+* [Installing the toolkit](Installing-the-toolkit)
+* [Converting the toolkit to HIP](Converting-the-toolkit-to-HIP)
 * [Folders structure](Folders structure)
 * [Code & Results quality](Code & Results quality)
 * [Results reproducibility](Results reproducibility)
