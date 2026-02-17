@@ -5,11 +5,11 @@ The priorities for W-SLDA Toolkit developers are as follows (from highest to low
 2. Performance.
 3. User-friendly interface.
 
-The highest priority is computational correctness, which is the fundamental issue in computational physics. The next one is performance, which points to programming techniques used for constructing the computational engine  (it is written using C+CUDA+MPI). 
+The highest priority is computational correctness, which is the fundamental issue in computational physics. The next one is performance, which points to the programming techniques used to construct the computational engine (it is written in C and CUDA with MPI). 
 
 # W-SLDA Toolkit quality
 
-Within W-SLDA Toolkit, we apply the following strategies to ensure a high level of confidence in the computation correctness:
+Within the W-SLDA Toolkit, we apply the following strategies to ensure a high level of confidence in the computation correctness:
 
 ## Level 1: Inspection of the results
 It is the most standard method (and in many groups, the only one). Namely,<br>
@@ -32,7 +32,7 @@ Actions taken within the W-SLDA Toolkit to support the level 2 quality checks:
 * [Testsuite](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/wikis/Testsuite): an automated system of executing test cases that checks the correctness of computation at the quantitative level. The automatic tests are executed routinely after each new commit to the main engine of the code. Presently, more than 300 test cases are implemented. 
 
 ## Level 3: Open-source & Transparency
-The review process by external researchers is a crucial aspect of science. It is standard practice in the case of scientific publication. In the context of scientific codes, it is less popular since it requires you to make your code available to others. However, we also observe that open-source/access movement gets stronger with time in computational physics. It is the next-level method that supports the implementation of high-quality code. It steams from Linus's law:<br> 
+The external review process is a crucial aspect of science. It is standard practice in scientific publications. In the context of scientific codes, it is less popular since it requires you to make your code available to others. However, we also observe that the open-source/access movement gets stronger with time in computational physics. It is the next-level method that supports the implementation of high-quality code. It stems from Linus's law:<br> 
 &nbsp;&nbsp;&nbsp;_given enough eyeballs, all bugs are shallow_.
 
 Actions taken within the W-SLDA Toolkit to support the level 3 quality checks:
