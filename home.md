@@ -11,9 +11,9 @@
   * [Python interface](https://pypi.org/project/wdata/)
   * [Python examples](https://gitlab.fizyka.pw.edu.pl/wtools/wdata/-/wikis/Examples/Python-examples)
 * [Integration with VisIt](https://gitlab.fizyka.pw.edu.pl/wtools/wdata/-/wikis/Visit-integration)
-  * [Visualising 2D data](VisIt with 2D data)
-  * [Visualising 1D data](VisIt with 1D data)
-* [Auxiliary tools](Auxiliary tools)
+  * [Visualising 2D data](VisIt-with-2D-data)
+  * [Visualising 1D data](VisIt-with-1D-data)
+* [Auxiliary tools and extensions](Auxiliary-tools)
 
 # Using codes
 * [Units](Units)
