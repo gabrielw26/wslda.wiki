@@ -1,5 +1,11 @@
-W-SLDA Toolkit provides various tools that may support the computation and data analysis process.
-In order to create them enter [tools](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/tree/public/tools) folder and edit (if necessary) header of [Makefile](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/blob/public/tools/Makefile). Next execute
+The W-SLDA Toolkit provides various tools to support the computation and data analysis processes. There are the following types of tools:
+|type | Purpose | More informations |
+|-----| ------- | ------------------|
+|wdata related| These tools manage w-data sets, such as copying them to a new set, truncating datasets, merging datasets, generating subsections, etc.<br>They are located in `$WSLDA/lib/wdata/tools/`.| For a complete list of tools, see [here](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/blob/public/lib/wdata/tools/README.md)|
+| W-SLDA supporting | These are tools that support W-SLDA infrastructure, like estimating memory needed for computation, conversion tools from old formats to new ones (to maintain legacy), etc. <br>They are located in `$WSLDA/tools/`.| For a complete list of tools, see [here](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/blob/public/tools/README.md) |
+
+# Old version of the page (Deprecated, it will be removed in the future) 
+In order to create them, enter [tools](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/tree/public/tools) folder and edit (if necessary) the header of [Makefile](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/blob/public/tools/Makefile). Next execute
 ```bash
 make
 ```
