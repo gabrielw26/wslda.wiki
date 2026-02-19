@@ -1,4 +1,4 @@
-
+The API Version defines a list of functions that are expected in files that define the physical problem. It is introduced to maintain backward compatibility with previous versions of the code.  
 
 | API Version | `predefines.h` | `problem-definition.h` | `logger.h` |
 |------|------|-------|-------|
