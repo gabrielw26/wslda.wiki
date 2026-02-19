@@ -140,7 +140,7 @@ For more details, see https://arxiv.org/abs/2201.07626.
 **NOTE**: the functional has been constructed for spin-symmetric systems, $`N_a=N_b`$.
 
 ## SLDAE with $`m/m^\star=1`$
-The last term of SLDAE functional (depending on currents $`j`$) introduces a significant cost to the computation process. In many cases, it is sufficient to proceed with the functional that neglects corrections related to the effective mass (actually the effective mass is not known with high precision). The W-SLDA Toolkit provides a variant of the SLDAE functional where the constraint $`\alpha_\lambda = m/m^\star=1`$ is imposed. In order to activate it, you need to use a flag (in `predefines.h`):
+The last term of the SLDAE functional (depending on currents $`j`$) introduces a significant cost to the computation process. In many cases, it is sufficient to proceed with the functional that neglects corrections related to the effective mass (actually, the effective mass is not known with high precision). The W-SLDA Toolkit provides a variant of the SLDAE functional where the constraint $`\alpha_\lambda = m/m^\star=1`$ is imposed. In order to activate it, you need to use a flag (in `predefines.h`):
 ```c
 /**
  * Sets the effective mass to be equal to 1.
