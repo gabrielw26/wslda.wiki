@@ -22,7 +22,8 @@
 * [Computational domain](Computational-domain)
 * [Physical quantities: energies, densities, potentials](Physical-quantities)
 * [Energy functionals](Functionals)
-* [Regularization schemes of the pairing field](Regularization schemes of the pairing field)
+* [Regularization schemes of the pairing field](Regularization-schemes-of-the-pairing field)
+* [Strict 2D or 1D modes](Strict-2D-or-1D mode)
 * [External potentials](External potentials)
 * [User defined parameters](User defined parameters)
 * [Setting reference scales](Reference scales)
@@ -45,7 +46,6 @@
 * [Broyden algorithm](Broyden algorithm)
 * [Fixed particle number and fixed chemical potential modes](Chemical potentials control)
 * [Automatic interpolations](Automatic interpolations)
-* [Strict 2D or 1D modes](Strict 2D or 1D mode)
 * [Timing of static code](Timing of static code)
 * [Examples](st-wslda-examples)
 
