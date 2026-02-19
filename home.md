@@ -19,7 +19,7 @@
 # Using codes
 * [Setting up calculations](Setting-up-calculations)
 * [Units](Units)
-* [Computation domain](Computation domain)
+* [Computational domain](Computational-domain)
 * [Accessing physical quantities](Physical quantities)
 * [Functionals](Functionals)
 * [Regularization schemes of the pairing field](Regularization schemes of the pairing field)
