@@ -14,11 +14,11 @@
   * [Visualising 2D data](VisIt-with-2D-data)
   * [Visualising 1D data](VisIt-with-1D-data)
 * [Auxiliary tools and extensions](Auxiliary-tools-and-extensions)
+* [API version](API-version)
 
 # Using codes
+* [Setting up calculations](Setting-up-calculations)
 * [Units](Units)
-* [Setting up calculations](Setting up calculations)
-* [API version](API version)
 * [Computation domain](Computation domain)
 * [Accessing physical quantities](Physical quantities)
 * [Functionals](Functionals)
