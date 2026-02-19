@@ -13,7 +13,7 @@
 * [Integration with VisIt](https://gitlab.fizyka.pw.edu.pl/wtools/wdata/-/wikis/Visit-integration)
   * [Visualising 2D data](VisIt-with-2D-data)
   * [Visualising 1D data](VisIt-with-1D-data)
-* [Auxiliary tools and extensions](Auxiliary-tools)
+* [Auxiliary tools and extensions](Auxiliary-tools-and-extensions)
 
 # Using codes
 * [Units](Units)
