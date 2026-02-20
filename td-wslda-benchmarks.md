@@ -1,4 +1,4 @@
-Scalings presented here are based on our measurements  
+The scalings presented here are based on our measurements.
 
 [[_TOC_]]
 
