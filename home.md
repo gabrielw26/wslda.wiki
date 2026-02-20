@@ -39,7 +39,7 @@
 * [Workflow chart](st-workflow-chart)
 * [Parallelization scheme](Parallelization-scheme-of-static-codes)
 * [Setting up diagonalization engine](Setting-up-diagonalization-engine)
-* [Memory usage](Memory usage of st-wslda)
+* [Memory usage](Memory-usage-of-st-wslda)
 * [Initialization of the solver](Initialization of the st-wslda solvers)
 * [Constraining densities and potentials](Constraining densities and potentials)
 * [Controlling convergence](Convergence control)
