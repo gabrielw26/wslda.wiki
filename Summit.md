@@ -1,4 +1,4 @@
-All data presented here are based on measurements from realistic calculations executed on [Summit](https://docs.olcf.ornl.gov/systems/summit_user_guide.html) system, within ALCC grant [Quantum Turbulence in Fermi Superfluids](https://www.olcf.ornl.gov/web-project/quantum-turbulence-in-fermi-superfluids/).
+All data presented here are based on measurements from realistic calculations executed on [Summit](https://docs.olcf.ornl.gov/systems/summit_user_guide.html) system, within the ALCC grant [Quantum Turbulence in Fermi Superfluids](https://www.olcf.ornl.gov/web-project/quantum-turbulence-in-fermi-superfluids/).
 # Cost scalings
 ## Static code
 * Raw data: [summit-scaling.txt](uploads/703387968474185a5966643ceb5591c6/summit-scaling.txt)
