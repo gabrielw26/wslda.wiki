@@ -46,6 +46,7 @@
 * [Constraining densities and potentials](Constraining-densities-and-potentials)
 * [Broyden algorithm](Broyden-algorithm)
 * [Automatic interpolations](Automatic-interpolations)
+* [Processing of wave-functions](Processing-of-wave-functions)
 * [Timing of static code](Timing-of-static-code)
 * [Usage examples](st-wslda-examples)
 
@@ -68,7 +69,6 @@
 ## Extensions
 * [W-SLDA Toolkit API](W-SLDA-Toolkit-API)
 * [List of extensions](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/blob/public/extensions/README.md)
-* [Processing of wave-functions](Processing-of-wave-functions)
 * [Testsuite](Testsuite)
 * [Helmholtz decomposition code](Helmholtz-decomposition-code)
 
