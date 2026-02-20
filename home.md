@@ -15,6 +15,7 @@
   * [Visualising 1D data](VisIt-with-1D-data)
 * [Auxiliary tools and extensions](Auxiliary-tools-and-extensions)
 * [API version](API-version)
+* [C and CUDA](C-and-CUDA)
 
 # Using codes
 * [Setting up calculations](Setting-up-calculations)
@@ -28,12 +29,11 @@
 * [User-defined parameters](User-defined-parameters)
 * [Setting reference scales](Reference-scales)
 * [Finite temperature calculations](Finite-temperature-calculations)
-* [C and CUDA](C and CUDA)
-* [Output files](Output files)
+* [Output files](Output-files)
 * [Logger](Logger)
-* [Global variables](Global variables)
-* [Checking correctness of settings](Checking correctness of settings)
-* [Campaign of calculations](Campaign of calculations)
+* [Global variables](Global-variables)
+* [Checking correctness of settings](Checking-correctness-of-settings)
+* [Campaign of calculations](Campaign-of-calculations)
 
 ## Static codes (st-wslda)
 * [Workflow chart](st workflow chart)
