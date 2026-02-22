@@ -5,6 +5,13 @@
 * [Folders structure](Folders-structure)
 * [Code & Results quality](Code-and-results-quality)
 * [Results reproducibility](Results-reproducibility)
+* [Detailed review paper about the W-SLDA Toolkit](https://arxiv.org/html/2602.08982)
+  * [Theoretical framework](https://arxiv.org/html/2602.08982#S2)
+  * [Algorithms](https://arxiv.org/html/2602.08982#S3)
+  * [Implementation](https://arxiv.org/html/2602.08982#S4)
+  * [The toolkit usage](https://arxiv.org/html/2602.08982#S5)
+  * [Ensuring high-quality results](https://arxiv.org/html/2602.08982#S6)
+  * [Applications](https://arxiv.org/html/2602.08982#S7)
 * [W-data format](https://gitlab.fizyka.pw.edu.pl/wtools/wdata)
   * [Format concept](https://gitlab.fizyka.pw.edu.pl/wtools/wdata/-/wikis/wdata%20format%20concept)
   * [C examples](https://gitlab.fizyka.pw.edu.pl/wtools/wdata/-/wikis/Examples/C-examples)
@@ -19,6 +26,7 @@
 
 # Using codes
 * [Setting up calculations](Setting-up-calculations)
+  * [Complete example: Josephson junction](Example-Josephson-junction)
 * [Units](Units)
 * [Computational domain](Computational-domain)
 * [Physical quantities: energies, densities, potentials](Physical-quantities)
