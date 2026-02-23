@@ -1,3 +1,6 @@
-[Content of Documentation](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/wikis/home)  
 [Official webpage](https://wslda.fizyka.pw.edu.pl/)  
-[W-BSK Toolkit](https://gitlab.fizyka.pw.edu.pl/wtools/wbsk/-/wikis/home)
+[Main Repo](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/) 
+[Main Doc](https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/wikis/home)  
+[W-BSK Toolkit](https://gitlab.fizyka.pw.edu.pl/wtools/wbsk/-/wikis/home)  
+Mirror Repos: [GitLab](https://gitlab.com/coldatoms/wslda), [GitHub](https://github.com/gabrielw26/wslda)  
+Mirror Docs: [GitLab](https://gitlab.com/coldatoms/wslda/-/wikis/home), [GitHub](https://github.com/gabrielw26/wslda/wiki)
