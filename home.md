@@ -50,7 +50,7 @@
 * [Memory usage](Memory-usage-of-st-wslda)
 * [Initialization of the solver](Initialization-of-the-st-wslda-solvers)
 * [Controlling convergence](Convergence-control)
-* [Fixed particle number vs fixed chemical potentials](Chemical-potentials-control)
+* [Fixed particle number vs fixed chemical potential](Chemical-potentials-control)
 * [Constraining densities and potentials](Constraining-densities-and-potentials)
 * [Broyden algorithm](Broyden-algorithm)
 * [Automatic interpolations](Automatic-interpolations)
